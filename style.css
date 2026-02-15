@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background: blue;
+}
+.loading{
+    margin-top: 50px;
+    text-align: center;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 15px;
+    background: rebeccapurple;
+    height: 300px;
+    max-width: 380px;
+    width: 100%;
+    border-radius: 20px;
+}
+.list{
+    background: wheat;
+    width: 1200px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 10px;
+    border-radius: 20px;
+    padding: 20px;
+}
+.box h2{
+    color: aqua;
+}
+.box p{
+    color: white;
+}
